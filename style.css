@@ -1,0 +1,15 @@
+:root{--shadow:0 6px 16px rgba(0,0,0,.25);--transition:all .3s ease;--secondary:#f0960e}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#3b2412;font-family:Verdana,sans-serif}
+a{text-decoration:none}
+.kolom{flex:1;padding-right:40px}
+.kolom .deskripsi{color:#f3e6d3}
+.social-icons a{width:42px;height:42px}
+.footer-column i{font-style:normal}
+@media (max-width:800px){
+  section.container{flex-direction:column}
+  .kolom{padding-right:0}
+  .gambar{width:100%;float:none}
+  .footer-container{grid-template-columns:1fr;row-gap:30px}
+  .contact{padding-left:20px}
+}
